@@ -1,0 +1,36 @@
+/* Altura del Hero para que destaque */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://nocturnadc.com/cdn/shop/files/preview_images/cf1b2321e3e147a4b921fa6c7124559c.thumbnail.0000000000.jpg?v=1772378858');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+}
+
+/* Efecto suave al hacer scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Ajuste de tarjetas de producto */
+.card {
+    transition: transform 0.3s;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+#contacto a {
+    transition: color 0.3s ease;
+    font-size: 1.1rem;
+}
+
+#contacto a:hover {
+    color: #0d6efd !important; /* Color azul de Bootstrap al pasar el mouse */
+}
+
+/* Opcional: Si quieres usar iconos de Bootstrap, añade este link en el <head> de tu HTML */
+/* <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"> */
